@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Registration / Service Request Form</title>
+</head>
+<body>
+
+    <h1>Company Registration / Service Request Form</h1>
+
+    <form action="#" method="post">
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                required
+                minlength="3"
+                maxlength="100"
+                pattern="[A-Za-z ]+"
+                placeholder="Enter your full name">
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="example@email.com">
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                required
+                pattern="[0-9]{10,15}"
+                placeholder="0712345678">
+        </fieldset>
+
+        <br>
+
+        <!-- Company Information -->
+        <fieldset>
+            <legend>Company Information</legend>
+
+            <label for="company">Company Name:</label><br>
+            <input
+                type="text"
+                id="company"
+                name="company"
+                required
+                minlength="2"
+                maxlength="100">
+            <br><br>
+
+            <label for="website">Company Website:</label><br>
+            <input
+                type="url"
+                id="website"
+                name="website"
+                placeholder="https://example.com">
+            <br><br>
+
+            <label for="size">Company Size:</label><br>
+            <select id="size" name="size" required>
+                <option value="">--Select Company Size--</option>
+                <option value="1-10">1 - 10 Employees</option>
+                <option value="11-50">11 - 50 Employees</option>
+                <option value="51-200">51 - 200 Employees</option>
+                <option value="201-500">201 - 500 Employees</option>
+                <option value="500+">500+ Employees</option>
+            </select>
+            <br><br>
+
+            <label for="industry">Industry:</label><br>
+            <input
+                type="text"
+                id="industry"
+                name="industry"
+                required
+                minlength="2"
+                maxlength="50">
+        </fieldset>
+
+        <br>
+
+        <!-- Service Request -->
+        <fieldset>
+            <legend>Service Request</legend>
+
+            <p>Service Type:</p>
+
+            <input type="radio" id="web" name="service" value="Web Development" required>
+            <label for="web">Web Development</label><br>
+
+            <input type="radio" id="design" name="service" value="Graphic Design">
+            <label for="design">Graphic Design</label><br>
+
+            <input type="radio" id="consulting" name="service" value="Consulting">
+            <label for="consulting">Consulting</label>
+
+            <br><br>
+
+            <p>Preferred Contact Method:</p>
+
+            <input type="checkbox" id="contactEmail" name="contact" value="Email">
+            <label for="contactEmail">Email</label><br>
+
+            <input type="checkbox" id="contactPhone" name="contact" value="Phone">
+            <label for="contactPhone">Phone</label><br>
+
+            <input type="checkbox" id="contactWhatsapp" name="contact" value="WhatsApp">
+            <label for="contactWhatsapp">WhatsApp</label>
+
+            <br><br>
+
+            <label for="date">Appointment Date:</label><br>
+            <input
+                type="date"
+                id="date"
+                name="date"
+                required
+                min="2026-01-01"
+                max="2027-12-31">
+            <br><br>
+
+            <label for="time">Appointment Time:</label><br>
+            <input
+                type="time"
+                id="time"
+                name="time"
+                required>
+            <br><br>
+
+            <label for="budget">Budget Range (USD):</label><br>
+            <input
+                type="number"
+                id="budget"
+                name="budget"
+                required
+                min="100"
+                max="100000"
+                placeholder="Enter your budget">
+        </fieldset>
+
+        <br>
+
+        <!-- Message & Agreement -->
+        <fieldset>
+            <legend>Message and Agreement</legend>
+
+            <label for="message">Additional Information:</label><br>
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                cols="40"
+                minlength="10"
+                maxlength="500"
+                placeholder="Write your message here..."></textarea>
+
+            <br><br>
+
+            <input
+                type="checkbox"
+                id="terms"
+                name="terms"
+                required>
+
+            <label for="terms">
+                I agree to the Terms and Conditions.
+            </label>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
